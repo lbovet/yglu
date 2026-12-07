@@ -66,7 +66,7 @@ var output = CodeMirror(document.getElementById('output'), {
 var process = () => {
     $('#output > .CodeMirror').addClass('disabled');
     $.post({
-        url: 'https://lbovet.pythonanywhere.com/yglu/process',
+        url: 'https://yglu.chee.li/yglu/process',
         data: JSON.stringify({ doc: input.getDoc().getValue() }),
         contentType: 'application/json',
         dataType: 'json'
